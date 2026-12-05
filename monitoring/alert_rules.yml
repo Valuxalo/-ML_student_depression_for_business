@@ -1,0 +1,11 @@
+groups:
+  - name: ml_model_alerts
+    rules:
+      - alert: LowModelF1
+        expr: ml_model_f1 < 0.988
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Model F1 score has decreased"
+          description: 'Current F1 score is {{ $value }}'

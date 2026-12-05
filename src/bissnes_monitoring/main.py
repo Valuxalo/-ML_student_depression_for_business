@@ -3,7 +3,7 @@ from drift import create_drift_dataset
 from calculate_drift import calculate_drift
 from calculate_fairness import calculate_fairness
 from inference import predict_current_dataset, calculate_metrics
-from monitoring.prometheus_metrics import (
+from bissnes_monitoring.monitoring.prometheus_metrics import (
     start_metrics_server,
     export_f1,
 )
